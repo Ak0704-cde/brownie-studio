@@ -1,0 +1,71 @@
+/* Styles for the menu button, order box and order form */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 2px solid currentColor;
+  color: inherit;
+  border-radius: 6px;
+  font-size: 1.4rem;
+  padding: 2px 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .menu-toggle { display: inline-block; }
+  header nav { display: none; flex-direction: column; width: 100%; }
+  header nav.open { display: flex; }
+}
+
+.add-btn {
+  background: #4a2c1a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  margin-top: 8px;
+  font: inherit;
+  cursor: pointer;
+}
+.add-btn:hover, .add-btn:focus-visible { background: #6b3f26; }
+
+#order { max-width: 640px; margin: 0 auto; }
+.order-box {
+  border: 1px solid #d9c7b8;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+.cart-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee2d8;
+}
+.cart-row .cart-name { flex: 1; }
+.cart-row button {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #4a2c1a;
+  background: #fff;
+  cursor: pointer;
+}
+.cart-total { font-weight: bold; text-align: right; margin-top: 10px; }
+
+.order-form label { display: block; margin-top: 12px; text-align: left; }
+.order-form input, .order-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-top: 4px;
+  font: inherit;
+  border: 1px solid #b8a08c;
+  border-radius: 6px;
+}
+.order-form .invalid { border-color: #b3261e; }
+.field-error { color: #b3261e; font-size: 0.9rem; min-height: 1.1em; margin: 2px 0 0; text-align: left; }
+#formMessage { margin-top: 14px; font-weight: bold; }
+#formMessage.success { color: #1b6e2f; }
+#formMessage.error { color: #b3261e; }

@@ -1,0 +1,38 @@
+body { 
+    font-family: Georgia, serif; 
+    background-color: linen; 
+    color: black; 
+    text-align: center; 
+    margin: 0; }
+header, footer { 
+    background: saddlebrown; 
+    color: white; 
+    padding: 15px; }
+nav a { 
+    color: wheat; 
+    margin: 0 10px; 
+    text-decoration: none; }
+.hero { 
+    background: sienna; 
+    color: white; 
+    padding: 60px 20px; }
+.btn { 
+    background: wheat; 
+    color: black; 
+    padding: 10px 25px; 
+    border-radius: 20px; 
+    text-decoration: none; }
+section { 
+    padding: 40px 20px; }
+.cards { 
+    display: flex; 
+    gap: 20px; 
+    justify-content: center; 
+    flex-wrap: wrap; }
+.card { 
+    background: white; 
+    padding: 20px; 
+    width: 250px; 
+    border-radius: 10px;
+    color: black;
+ }
