@@ -1,4 +1,4 @@
-# Brownie Express
+# Brownie Studio
 
 A responsive website for a brownie shop, built with HTML, CSS and JavaScript.
 
